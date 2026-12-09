@@ -1,100 +1,86 @@
 <div align="center">
-   <h1>Hi there, I'm Lucas <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> </h1>
-   <h1>Heres my previous company's <a href="https://Github.com/Lucas-Rock-Clear">Github</a></h1>
-   
-  
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f2a48,100:6e40c9&height=180&section=header&text=Lucas%20Alves&fontSize=48&fontColor=e6edf3&fontAlignY=38&desc=Backend-hearted%20Full%20Stack%20Developer&descAlignY=60&descSize=16" width="100%" />
+
+<a href="https://github.com/Mazeekel">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=8B7CF6&center=true&vCenter=true&width=520&lines=Building+the+parts+nobody+sees;APIs%2C+data+and+everything+in+between;Python+%E2%80%A2+Ruby+%E2%80%A2+C%23+%E2%80%A2+JavaScript;Long+and+hard+is+thou+fight+%E2%9A%94%EF%B8%8F" alt="Typing intro" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/lucas-alves-de-souza-92b09b17b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://reddit.com/u/Mazeekel"><img src="https://img.shields.io/reddit/user-karma/combined/Mazeekel?style=for-the-badge&label=karma&logo=reddit&logoColor=white&color=FF4500" alt="Reddit karma" /></a>
+  <a href="https://github.com/Mazeekel?tab=followers"><img src="https://img.shields.io/github/followers/Mazeekel?style=for-the-badge&logo=github&color=238636" alt="GitHub followers" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Mazeekel&style=for-the-badge&color=6e40c9&label=VISITORS" alt="Profile views" />
+</p>
+
 </div>
 
-<p align='center'>
-   <a href="https://www.linkedin.com/in/lucas-alves-de-souza-92b09b17b/?originalSubdomain=br"><img height="30" src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/linkedin.png?raw=true"></a>&nbsp;&nbsp;
-   <p align="center">
-  <a href="https://github.com/Mazeekel/Mazeekel">
-    <img src="https://komarev.com/ghpvc/?username=Mazeekel" alt="page views" />
-  </a>
-  <a href="https://reddit.com/u/Mazeekel">
-    <img alt="Reddit User Karma" src="https://img.shields.io/reddit/user-karma/combined/Mazeekel?label=karma&logo=reddit">
-  </a>
-  <a href="https://github.com/Mazeekel?tab=followers">
-    <img alt="GitHub followers" src="https://img.shields.io/github/followers/Mazeekel?color=green&logo=github">
-  </a>
- </p>
- 
- 
+---
 
+## 🛰️ Mission Log
 
+```python
+class Lucas:
+    role      = "Full Stack Developer"
+    heart     = "Backend"            # where the real magic happens
+    languages = ["Python", "Ruby", "C#", "JavaScript"]
+
+    side_quests = [
+        "🎮 Gaming — my first and longest-running passion",
+        "🔭 Cosmology — staring at the void, hoping it stares back",
+        "🛸 Sci-fi & ⚔️ High Fantasy — worlds worth getting lost in",
+        "🏛️ Ancient & Victorian warfare — a proud history nerd",
+    ]
+
+    def philosophy(self):
+        return ("Know what is within your control and what isn't. "
+                "That's the key to a happy life. 📚")
+```
+
+> Previously building things at **[Rock Clear](https://github.com/Lucas-Rock-Clear)** — check out that work too.
+
+---
+
+## ⚒️ Arsenal
 
 <div align="center">
-<h3><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> Lucas Alves | 💻 Full Stack Developer | 🛸 Brazil <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"></h3>
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,ruby,cs,js,html&theme=dark" alt="Languages" />
+
+**Frameworks & Runtime**
+
+<img src="https://skillicons.dev/icons?i=django,rails,nodejs,react&theme=dark" alt="Frameworks" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" alt="Tools" />
+
 </div>
 
+---
 
- <h5 align="center">
-   <i>⚡️Long and hard is thou fight :lion:⚡️</i>
-  </h5>
- 
- 
-<br />
+## 📊 Battle Stats
 
-<img align="right" height="270px" width="450px" alt="GIF" src="https://thumbs.gfycat.com/AffectionateDesertedGoa-max-1mb.gif" />
-<p align="center">
-  <h3> I'm 25 years old Full-Stack developer from Brasil.</h3>
-</p>
+<div align="center">
 
- - :video_game: Gaming is my passion :joystick:
-   
- - 🔭 Cosmology enthusiast
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mazeekel&theme=tokyonight" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Mazeekel&theme=tokyonight" alt="Top languages" />
 
- - 🛸 Into Sci-fy and High Fantasy ⚔️:.
- 
- - :crossed_swords: Also a Huge Ancient/Victorian Warfare nerd
- 
- - I do fullstack but my :heart: lies in the Backend
- 
- - Being aware of things under and out of your controll is the key to live a happy life :books:
+<img src="https://streak-stats.demolab.com?user=Mazeekel&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
+</div>
 
-<p align="center" >
-<a href="https://github.com/anuraghazra/github-readme-stats"> 
-    <img  src="https://github-readme-stats.vercel.app/api?username=Mazeekel&&show_icons=true&theme=dark"/>
-  </a>
-</p>
+---
 
-<br />
+## 🤝 Join the Party
 
-### - Languages and Tools...
+Contributions via [GitHub Flow](https://guides.github.com/introduction/flow), issues and feature requests are always welcome.
+If something here helped you, drop a ⭐ — it keeps the campfire burning.
 
-<p align="center">
-  <!-- For more icons please follow  https://github.com/MikeCodesDotNET/ColoredBadges -->
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/html.svg" alt="html" style="vertical-align:top; margin:4px">    
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/csharp.svg" alt="csharp" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/languages/js.svg" alt="js" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/frameworks/react.svg" alt="react" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/misc/chrome.svg" alt="chrome" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/misc/cloud.svg" alt="cloud" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/misc/datascience.svg" alt="datascience" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/services/npm.svg" alt="npm" style="vertical-align:top; margin:4px">
-  <img src="https://raw.githubusercontent.com/8bithemant/8bithemant/master/svg/dev/tools/visualstudio_code.svg" alt="vscode" style="vertical-align:top; margin:4px">
-  <img src="https://github.com/MikeCodesDotNET/ColoredBadges/raw/master/svg/dev/frameworks/nodejs_larger.svg" alt="vscode" style="vertical-align:top; margin:4px">
-</p>
-<p align="center">
-<img src="https://img.shields.io/badge/rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white" alt="vscode" style="vertical-align:top; margin:4px">
-<img src="https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white" alt="vscode" style="vertical-align:top; margin:4px">
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6e40c9,50:1f2a48,100:0d1117&height=110&section=footer" width="100%" />
 
-
-</p>
- 
-   
-<br />
-
-<h2 align="center">🤝 Support</h2>
-
-<p align="center">🎀 Contributions (<a href="https://guides.github.com/introduction/flow" title="GitHub flow">GitHub Flow</a>), 🔥 issues, and 🥮 feature requests are most welcome!</p>
-
-<p align="center">💙 If you like my projects, Give them ⭐ and Share it with friends!</p>
-</p>
-<p align="center">Made with ❤️ in Brazil</p>
-
-<p align="center">
-        <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" alt="Github Stats" />
-</p>
+</div>
